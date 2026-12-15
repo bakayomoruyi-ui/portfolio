@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Portfolio — Bakay Omoruyi</title>
-<meta name="claude:search" content="Site portfolio étudiant en BUT 2 GEII (génie électrique et informatique industrielle), année 2025-2026. Une page d'accueil en hub mène à chaque partie : profil, compétences, projets, métronome, dossier de fabrication, procédure, identification et conclusion. Look éditorial noir et blanc, grandes lettres serif italiques, comme une diapo de portfolio.">
+<meta name="claude:search" content="Site portfolio d'apprenti en BUT 2 GEII (génie électrique et informatique industrielle), année 2025-2026. Une page d'accueil en hub mène à chaque partie : profil, compétences, projets, métronome, dossier de fabrication, procédure, identification et conclusion. Look éditorial noir et blanc, grandes lettres serif italiques, comme une diapo de portfolio.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -45,14 +45,15 @@ img{display:block;max-width:100%}
 </div></div>
 
 <style>
-.hero{display:grid;grid-template-columns:48px minmax(0,1fr);border-bottom:1px solid var(--line)}
+.hero{display:grid;grid-template-columns:48px minmax(0,1fr);border-bottom:1px solid var(--line);min-height:calc(100svh - 61px)}
 .rail{border-right:1px solid var(--line);display:flex;align-items:center;justify-content:center}
 .rail span{writing-mode:vertical-rl;font-family:"Instrument Serif",serif;font-style:italic;font-size:17px;white-space:nowrap;display:flex;gap:18px;align-items:center}
 .rail i{display:inline-block;width:14px;height:26px;border:1px solid #fff;border-radius:8px}
-.hb{padding:clamp(32px,6vw,72px) clamp(16px,4vw,56px)}
-.big{font-size:clamp(92px,18vw,260px);line-height:.82;letter-spacing:-.045em}
-.big span{font-style:normal}.big em{display:block;padding-left:.9em}
-.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px 32px;margin-top:clamp(24px,4vw,44px);font-family:"Instrument Serif",serif;font-style:italic;font-size:clamp(20px,2.2vw,28px)}
+.hb{padding:clamp(32px,6vw,72px) clamp(16px,4vw,56px);display:flex;flex-direction:column;justify-content:center}
+.big{font-size:clamp(110px,min(30vw,38svh),400px);line-height:.8;letter-spacing:-.045em}
+.big span{font-style:normal;display:block}.big em{display:inline-block;padding-left:.9em}
+@media(min-width:821px){.big{white-space:nowrap}.big span,.big em{display:inline;padding-left:0}}
+.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px 32px;margin-top:clamp(48px,7vh,96px);font-family:"Instrument Serif",serif;font-style:italic;font-size:clamp(20px,2.2vw,28px)}
 .meta small{display:block;font-family:Inter,sans-serif;font-style:normal;font-size:14px;color:var(--mute)}
 .part{padding:clamp(48px,7vw,88px) 0 0}
 .part:last-of-type{padding-bottom:clamp(48px,7vw,88px)}
@@ -78,7 +79,7 @@ img{display:block;max-width:100%}
     <div class="hb">
       <h1 class="big"><span>Port</span><em>folio</em></h1>
       <div class="meta">
-        <div>Bakay Omoruyi<small>Étudiant en génie électrique et informatique industrielle</small></div>
+        <div>Bakay Omoruyi<small>Apprenti en génie électrique et informatique industrielle</small></div>
         <div>BUT 2 GEII<small>Année 2025-2026</small></div>
       </div>
     </div>
@@ -506,7 +507,9 @@ function show(){
 }
 crumb.addEventListener('click',()=>{if(location.hash&&location.hash!=='#accueil')location.hash='accueil'});
 crumb.style.cursor='pointer';
-addEventListener('hashchange',show);show();
+addEventListener('hashchange',()=>{show();fit()});show();
+function fit(){const h=document.querySelector('.big');if(!h||!h.offsetParent)return;h.style.fontSize='100px';const L=h.getBoundingClientRect().left;const r=Math.max((()=>{const g=document.createRange();g.selectNodeContents(h.querySelector('span'));return g.getBoundingClientRect().right})(),h.querySelector('em').getBoundingClientRect().right);const w=h.clientWidth;if(r-L>0)h.style.fontSize=(100*w/(r-L)*0.98)+'px';}
+fit();addEventListener('resize',fit);if(document.fonts)document.fonts.ready.then(fit);
 }
 </script>
 </body>
