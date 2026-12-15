@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio — Bakay Omoruyi</title>
+<meta name="claude:search" content="Site portfolio étudiant en BUT 1 GEII (génie électrique et informatique industrielle), année 2025-2026. Une page d'accueil en hub mène à chaque partie : profil, compétences, projets, métronome, dossier de fabrication, procédure, identification et conclusion. Look éditorial noir et blanc, grandes lettres serif italiques, comme une diapo de portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#000;--ink:#fff;--mute:#a7a7a7;--line:#2a2a2a;--acc:#7c8cff;--card:#0d0d0d}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.serif{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-style:italic;line-height:1.05;margin:0}
+h2{font-size:clamp(44px,8vw,96px);letter-spacing:-.02em}
+h3{font-size:clamp(26px,3.4vw,36px)}
+p{margin:0 0 1em;max-width:66ch}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.ph{background:var(--card);border:1px solid var(--line);overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph.w img{object-fit:contain;background:#fff}
+.cap{font-size:14px;color:var(--mute);margin-top:10px}
+.kick{font-family:"Instrument Serif",serif;font-style:italic;font-size:20px;color:var(--acc);margin-bottom:8px}
+.view{display:none}.view.on{display:block}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:rgba(0,0,0,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:16px;min-height:60px}
+.top a.home{font-family:"Instrument Serif",serif;font-style:italic;font-size:22px;text-decoration:none;margin-right:auto;white-space:nowrap}
+.crumb{color:var(--mute);font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pill{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid #fff;text-decoration:none;font-weight:500;font-size:15px;white-space:nowrap}
+.pill.solid{background:#fff;color:#000}
+.pill:focus-visible,a:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+</style>
+<div class="top"><div class="wrap">
+  <a class="home" href="#accueil">Bakay Omoruyi</a>
+  <span class="crumb" id="crumb">Portfolio · BUT 1 GEII</span>
+  <a class="pill solid" href="#contact">Contact</a>
+</div></div>
+
+<!-- ================= HUB ================= -->
+<style>
+.hero{display:grid;grid-template-columns:48px minmax(0,1fr);border-bottom:1px solid var(--line)}
+.rail{border-right:1px solid var(--line);display:flex;align-items:center;justify-content:center}
+.rail span{writing-mode:vertical-rl;font-family:"Instrument Serif",serif;font-style:italic;font-size:17px;white-space:nowrap;display:flex;gap:18px;align-items:center}
+.rail i{display:inline-block;width:14px;height:26px;border:1px solid #fff;border-radius:8px}
+.hb{padding:clamp(32px,6vw,72px) clamp(16px,4vw,56px)}
+.big{font-size:clamp(92px,18vw,260px);line-height:.82;letter-spacing:-.045em}
+.big span{font-style:normal}.big em{display:block;padding-left:.9em}
+.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px 32px;margin-top:clamp(24px,4vw,44px);font-family:"Instrument Serif",serif;font-style:italic;font-size:clamp(20px,2.2vw,28px)}
+.meta small{display:block;font-family:Inter,sans-serif;font-style:normal;font-size:14px;color:var(--mute)}
+.part{padding:clamp(48px,7vw,88px) 0 0}
+.part:last-of-type{padding-bottom:clamp(48px,7vw,88px)}
+.phead{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;border-bottom:1px solid #fff;padding-bottom:14px;margin-bottom:22px}
+.phead h2{font-size:clamp(40px,6vw,72px)}
+.phead span{color:var(--mute);font-size:15px}
+.tiles{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr))}
+.tile{position:relative;display:block;text-decoration:none;border:1px solid var(--line);background:var(--card);overflow:hidden;aspect-ratio:4/3;transition:border-color .2s}
+.tile img{width:100%;height:100%;object-fit:cover;opacity:.55;transition:opacity .3s,transform .5s}
+.tile.w img{object-fit:contain;background:#fff;opacity:.35}
+.tile div{position:absolute;inset:auto 0 0 0;padding:18px 20px;background:linear-gradient(transparent,#000 70%)}
+.tile b{display:block;font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;font-size:clamp(28px,3vw,36px);line-height:1.05}
+.tile small{display:block;color:#cfcfcf;font-size:14px;margin-top:4px}
+.tile:hover,.tile:focus-visible{border-color:#fff;outline:none}
+.tile:hover img,.tile:focus-visible img{opacity:.85;transform:scale(1.04)}
+.tile.tx{background:#0d0d0d}.tile.tx::before{content:"";position:absolute;top:18px;right:20px;width:54px;height:54px;border:1px solid #fff;border-radius:50%}.tile.tx div{background:none}
+.tile.lead{grid-column:span 2;aspect-ratio:auto;min-height:260px}
+@media(max-width:600px){.tile.lead{grid-column:auto;aspect-ratio:4/3;min-height:0}.hero{grid-template-columns:36px minmax(0,1fr)}}
+</style>
+<main class="view on" id="v-accueil">
+  <header class="hero">
+    <div class="rail"><span>Portfolio <i></i> Bakay Omoruyi <i></i> BUT 1 GEII 2025-2026</span></div>
+    <div class="hb">
+      <h1 class="big"><span>Port</span><em>folio</em></h1>
+      <div class="meta">
+        <div>Bakay Omoruyi<small>Étudiant en génie électrique et informatique industrielle</small></div>
+        <div>BUT 1 GEII<small>Année 2025-2026</small></div>
+      </div>
+    </div>
+  </header>
+  <div class="wrap">
+    <section class="part">
+      <div class="phead"><h2>Qui suis-je ?</h2><span>Profil et coordonnées</span></div>
+      <div class="tiles">
+        <a class="tile lead" href="#profil"><img src="img/univ.jpg" alt=""><div><b>Mon profil</b><small>Parcours, expériences, compétences et CV</small></div></a>
+        <a class="tile" href="#contact"><img src="img/keysight.jpg" alt=""><div><b>Contact</b><small>E-mail et téléphone</small></div></a>
+      </div>
+    </section>
+    <section class="part">
+      <div class="phead"><h2>I — Concevoir</h2><span>Compétences acquises · projets menés</span></div>
+      <div class="tiles">
+        <a class="tile" href="#competences"><img src="img/breadboard.jpg" alt=""><div><b>Mes compétences</b><small>Électronique, VHDL, mesure, Arduino, simulation</small></div></a>
+        <a class="tile" href="#projets"><img src="img/vhdl.jpg" alt=""><div><b>Mes projets</b><small>Électronique, info (VHDL, Arduino) et SAE</small></div></a>
+        <a class="tile" href="#metronome"><img src="img/pcb2.jpg" alt=""><div><b>Métronome</b><small>Du schéma fonctionnel à la carte</small></div></a>
+        <a class="tile w" href="#dossier"><img src="img/cr.jpg" alt=""><div><b>Dossier de fabrication</b><small>Compte rendu Métronome</small></div></a>
+      </div>
+    </section>
+    <section class="part">
+      <div class="phead"><h2>II — Vérifier</h2><span>Méthode d'exécution · conclusion</span></div>
+      <div class="tiles">
+        <a class="tile" href="#procedure"><img src="img/simu.jpg" alt=""><div><b>Procédure</b><small>Préparer, câbler, programmer, mesurer</small></div></a>
+        <a class="tile w" href="#identification"><img src="img/dice.jpg" alt=""><div><b>Identification</b><small>Le dé électronique</small></div></a>
+        <a class="tile" href="#conclusion"><img src="img/osc.jpg" alt=""><div><b>Conclusion</b><small>Bilan de l'année</small></div></a>
+      </div>
+    </section>
+    <section class="part">
+      <div class="phead"><h2>III — Bilan et avenir</h2><span>Analyse réflexive · parcours · interview</span></div>
+      <div class="tiles">
+        <a class="tile tx" href="#analyse"><div><b>Analyse réflexive</b><small>Ce que j'ai appris, mes difficultés, mes axes de progrès</small></div></a>
+        <a class="tile" href="#parcours"><img src="img/univ.jpg" alt=""><div><b>Parcours et perspectives</b><small>D'où je viens, ma réorientation, la suite</small></div></a>
+        <a class="tile tx" href="#interview"><div><b>Interview</b><small>Questions et réponses</small></div></a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<!-- ================= PAGES ================= -->
+<style>
+.pg{padding:clamp(40px,7vw,88px) 0}
+.ph1{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:clamp(20px,3vw,32px);margin-bottom:clamp(28px,5vw,56px)}
+.pager{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:clamp(48px,7vw,80px);border-top:1px solid var(--line);padding-top:24px}
+.pager a{text-decoration:none;display:flex;flex-direction:column;gap:2px;min-height:44px;padding:6px 0}
+.pager a small{color:var(--mute);font-size:13px}
+.pager a b{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;font-size:26px}
+.pager a.nx{text-align:end;margin-left:auto}
+.pager a:hover b{color:var(--acc)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start}
+@media(max-width:780px){.two{grid-template-columns:1fr}}
+</style>
+
+<style>
+.coord{border:1px solid #fff;padding:16px 22px;margin-top:20px;max-width:440px}
+.coord p{font-family:"Instrument Serif",serif;font-style:italic;font-size:24px;margin:0;line-height:1.5}
+.banner{margin:0 0 clamp(28px,5vw,56px);position:relative;border:1px solid var(--line);overflow:hidden;aspect-ratio:1030/464;max-height:440px;width:100%}.banner img{width:100%;height:100%;object-fit:cover}.banner figcaption{position:absolute;left:0;bottom:0;background:#000;padding:8px 16px;font-family:"Instrument Serif",serif;font-style:italic;font-size:20px}
+.who{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center;margin-bottom:clamp(32px,5vw,56px)}
+.face{width:100%;aspect-ratio:1;border-radius:50%;object-fit:cover;border:2px solid #fff;outline:1px solid var(--acc);outline-offset:8px}
+.nm{font-size:clamp(36px,5vw,56px)}
+.role{color:var(--mute);margin:10px 0 16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chips span{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
+.tl{list-style:none;margin:16px 0 0;padding:0;border-left:1px solid #fff}
+.tl li{position:relative;padding:0 0 22px 22px}
+.tl li::before{content:"";position:absolute;left:-5px;top:7px;width:9px;height:9px;border-radius:50%;background:var(--acc)}
+.tl time{display:block;font-size:13px;color:var(--acc)}
+.tl b{display:block;font-weight:500}
+.tl span{color:var(--mute);font-size:15px}
+.ls{margin:14px 0 0;padding-left:20px;color:var(--mute)}.ls li{margin-bottom:6px}
+.cvrow{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:end;margin-top:clamp(48px,7vw,80px);border-top:1px solid var(--line);padding-top:clamp(40px,6vw,64px)}
+@media(max-width:780px){.who,.cols,.cvrow{grid-template-columns:1fr}.face{max-width:180px}}
+.cvbox{max-width:420px;width:100%;justify-self:end}
+.cvbox .ph{aspect-ratio:701/990}
+@media(max-width:780px){.cvbox{justify-self:start}}
+</style>
+<main class="view" id="v-profil"><div class="wrap pg">
+  <div class="ph1"><div><div class="kick">Profil</div><h2>Qui suis-je ?</h2></div></div>
+  <div class="who">
+    <img class="face" src="img/portrait.jpg" alt="Portrait de Bakay Omoruyi">
+    <div>
+      <h3 class="nm">Bakay Omoruyi</h3>
+      <p class="role">Apprenti en BUT GEII (génie électrique et informatique industrielle) à l'Université d'Évry Paris-Saclay</p>
+      <div class="chips"><span>Essonne (91)</span><span>Anglais C1</span><span>Espagnol A2</span><span>Habilitation B1V</span></div>
+      <div class="coord"><p><a href="mailto:bakayomoruyi@gmail.com">bakayomoruyi@gmail.com</a></p><p>+33 7 58 41 87 01</p></div>
+    </div>
+  </div>
+  <figure class="banner"><img src="img/univ.jpg" alt="Bâtiment de l'Université d'Évry"><figcaption>Université d'Évry</figcaption></figure>
+  <div class="cols">
+    <div>
+      <h3>Formations</h3>
+      <ol class="tl">
+        <li><time>2025 – en cours</time><b>BUT GEII</b><span>Univ. Évry Paris-Saclay</span></li>
+        <li><time>2025</time><b>Habilitation électrique B1V</b><span>Univ. Évry Paris-Saclay</span></li>
+        <li><time>2022 – 2023</time><b>Baccalauréat technologique</b><span>LPO Gaspard Monge</span></li>
+      </ol>
+      <h3 style="margin-top:40px">Expériences</h3>
+      <ol class="tl">
+        <li><time>2024 – 2025</time><b>Agent d'accueil, Mairie (Tremplin citoyen)</b><span>Accueil et orientation du public, travail en équipe, organisation et gestion des priorités</span></li>
+        <li><time>2022 – 2023</time><b>Vendeur, Grigny Coup de pouce</b><span>Service client, atteinte d'objectifs de vente, réception et mise en rayon des produits</span></li>
+        <li><time>2020 – 2021</time><b>Babysitting, Île-de-France</b><span>Sens des responsabilités, gestion des collectifs</span></li>
+      </ol>
+    </div>
+    <div>
+      <h3>Compétences techniques</h3>
+      <ul class="ls">
+        <li>Lecture et compréhension de schémas électriques</li><li>Réalisation de montages électroniques simples</li><li>Prototypage de circuits électroniques</li><li>Utilisation d'appareils de mesure (multimètre, oscilloscope)</li><li>Bases en programmation</li><li>Maîtrise professionnelle du Pack Office</li>
+      </ul>
+      <h3 style="margin-top:32px">En cours d'acquisition</h3>
+      <div class="chips"><span>Électronique analogique et numérique</span><span>Électricité générale</span><span>Mesures et instrumentation</span><span>Bases en automatismes</span><span>Programmation (Python / C)</span></div>
+      <h3 style="margin-top:32px">Compétences transversales</h3>
+      <div class="chips"><span>Travail en équipe</span><span>Rigueur</span><span>Capacité d'adaptation</span><span>Organisation</span><span>Autonomie</span></div>
+      <h3 style="margin-top:32px">Autres projets</h3>
+      <div class="chips"><span>Robot sumo</span><span>Robot suiveur de ligne</span><span>Jeu casse-brique</span></div>
+    </div>
+  </div>
+  <div class="cvrow">
+    <div class="cvbox"><div class="ph w"><img src="img/cv.jpg" alt="CV de Bakay Omoruyi"></div></div>
+    <div><h3>Mon CV</h3><p class="cap">Version complète en une page.</p></div>
+  </div>
+</div></main>
+
+<style>
+.skills{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.skill .ph{aspect-ratio:3/4;transform:skewX(-6deg)}
+.skill .ph img{transform:skewX(6deg) scale(1.12)}
+.skill h3{font-size:26px;margin-top:16px}
+.skill p{font-size:15px;color:var(--mute);margin:6px 0 0}
+@media(max-width:900px){.skills{grid-template-columns:repeat(2,minmax(0,1fr))}.skill .ph,.skill .ph img{transform:none}}
+</style>
+<main class="view" id="v-competences"><div class="wrap pg">
+  <div class="ph1"><div><div class="kick">I — Concevoir · compétences acquises</div><h2>Mes compétences</h2></div></div>
+  <div class="skills" id="skills"></div>
+</div></main>
+
+<style>
+.projs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2.5vw,32px)}
+.proj .ph{aspect-ratio:384/527}
+.tag{display:inline-block;margin-top:14px;background:#fff;color:#000;font-family:"Instrument Serif",serif;font-style:italic;font-size:20px;padding:4px 18px}
+.proj p{color:var(--mute);font-size:15px;margin-top:10px}
+.proj a{color:var(--acc)}
+@media(max-width:760px){.projs{grid-template-columns:1fr 1fr}}
+@media(max-width:460px){.projs{grid-template-columns:1fr}}
+</style>
+<main class="view" id="v-projets"><div class="wrap pg">
+  <div class="ph1"><div><div class="kick">I — Concevoir · projets menés</div><h2>Mes projets</h2></div></div>
+  <div class="projs">
+    <div class="proj"><div class="ph"><img src="img/osc.jpg" alt="Mesure d'un signal à l'oscilloscope"></div><span class="tag">Électronique</span><p>Montages à base de circuits intégrés et relevés de signaux carrés à l'oscilloscope.</p></div>
+    <div class="proj"><div class="ph"><img src="img/vhdl.jpg" alt="Code VHDL dans ISE Project Navigator"></div><span class="tag">Info</span><p>VHDL sur FPGA (carte Basys 2, sous ISE) : un multiplexeur 4 entrées qui envoie l'entrée choisie vers une LED. Et en Arduino, le programme « Projet ferme ».</p></div>
+    <div class="proj"><div class="ph"><img src="img/pcb1.jpg" alt="Carte du métronome réalisée en SAE"></div><span class="tag">SAE</span><p>Réalisation d'un métronome électronique. <a href="#metronome">Voir le projet</a></p></div>
+  </div>
+</div></main>
+
+<style>
+.bloc{background:#fff;padding:clamp(10px,2vw,20px)}.bloc img{width:100%}
+.chain{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:22px 0 10px}
+.chain span{border:1px solid #fff;padding:8px 14px;font-family:"Instrument Serif",serif;font-style:italic;font-size:19px}
+.chain span small{font-family:Inter,sans-serif;font-style:normal;font-size:13px;color:var(--mute);margin-left:6px}
+.chain b{font-weight:400;color:var(--acc)}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:clamp(32px,5vw,56px) 0}
+.facts div{background:#000;padding:20px}
+.facts b{display:block;font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;font-size:clamp(30px,4vw,44px);line-height:1}
+.facts span{font-size:14px;color:var(--mute)}
+.sub{margin:clamp(40px,6vw,72px) 0 18px;display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.det{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,2fr);gap:14px;align-items:start}
+.det .ph{background:#fff}
+.det .ph img{object-fit:contain}
+.det p{color:var(--mute);font-size:15px}
+.photos{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.photos .ph{aspect-ratio:9/12}
+@media(max-width:820px){.facts{grid-template-columns:1fr 1fr}.det{grid-template-columns:1fr 1fr}.det>div:last-child{grid-column:span 2}}
+</style>
+<main class="view" id="v-metronome"><div class="wrap pg">
+  <div class="ph1"><div><div class="kick">I — Concevoir · projet mené (SAE)</div><h2>Métronome</h2></div></div>
+  <div class="bloc"><img src="img/bloc.jpg" alt="Schéma fonctionnel du métronome : astable 1, inverseur, astable 2, amplificateur, haut-parleur"></div>
+  <div class="cap">Schéma fonctionnel</div>
+  <div class="chain"><span>Astable 1</span><b>→</b><span>Inverseur</span><b>→</b><span>Astable 2<small>on/off · 250 Hz – 10 kHz</small></span><b>→</b><span>Amplificateur</span><b>→</b><span>Haut-parleur</span></div>
+  <p>Le métronome enchaîne deux montages astables à NE555. L'astable 1, via un inverseur à transistor, commande la mise en marche de l'astable 2, qui produit une fréquence audible réglable de 250 Hz à 10 kHz. Le signal est ensuite amplifié et envoyé au haut-parleur.</p>
+  <div class="facts">
+    <div><b>15 V</b><span>Alimentation</span></div>
+    <div><b>2 × NE555</b><span>Astables 1 et 2</span></div>
+    <div><b>250 Hz – 10 kHz</b><span>Plage de l'astable 2</span></div>
+    <div><b>5 blocs</b><span>Du signal au son</span></div>
+  </div>
+  <div class="sub"><h3>Schéma électrique</h3><span class="cap" style="margin:0">Astable 1 · inverseur · astable 2 · amplificateur</span></div>
+  <div class="bloc"><img src="img/manu.jpg" alt="Schéma électrique complet du métronome annoté à la main"></div>
+  <div class="sub"><h3>Blocs étudiés en détail</h3></div>
+  <div class="det">
+    <div class="ph"><img src="img/det_ast.jpg" alt="Détail de l'astable 1 : P1, R1, R2, C1 et NE555"></div>
+    <div class="ph"><img src="img/det_t1.jpg" alt="Détail de l'inverseur : Rd, DEL, Rc1 et transistor T1"></div>
+    <div><p><b style="color:#fff;font-weight:500">Astable 1</b> : NE555 avec P1, R1, R2 et C1 (10 nF), découplé par un condensateur de 100 µF.</p><p><b style="color:#fff;font-weight:500">Inverseur</b> : transistor T1 avec Rc1, et une DEL témoin protégée par Rd.</p></div>
+  </div>
+  <div class="sub"><h3>La carte réalisée</h3></div>
+  <div class="photos">
+    <div class="ph"><img src="img/pcb2.jpg" alt="Carte du métronome vue de dessus"></div>
+    <div class="ph"><img src="img/pcb1.jpg" alt="Carte du métronome vue de côté avec haut-parleur"></div>
+  </div>
+</div></main>
+
+<style>
+.doc .ph{aspect-ratio:798/1131;max-width:360px}
+.doc ol{margin:0;padding-left:22px;color:var(--mute)}
+.doc ol{list-style:none;padding:0}.doc li{margin-bottom:14px}.doc li b{color:#fff;font-weight:500}.doc ul{margin:6px 0 0;padding-left:20px}.doc ul li{margin:2px 0}
+</style>
+<main class="view" id="v-dossier"><div class="wrap pg">
+  <div class="ph1"><div><div class="kick">I — Concevoir · projet mené</div><h2>Dossier de fabrication</h2></div></div>
+  <div class="two doc">
+    <div class="ph w"><img src="img/cr.jpg" alt="Première page du compte rendu Métronome"></div>
+    <div>
+      <h3>Compte rendu Métronome</h3>
+      <p style="margin-top:14px">Le dossier documente le projet de bout en bout :</p>
+      <ol class="toc">
+<li><b>I. Introduction</b> : description du fonctionnement du métronome<ul><li>Schéma fonctionnel</li><li>Les chronogrammes</li><li>Les grands principes du fonctionnement</li></ul></li>
+<li><b>II. Bloc fonctionnel 1 (l'astable 1)</b><ul><li>Schéma électrique</li><li>Calcul théorique des composants</li><li>Vérification théorique des performances</li><li>Validation expérimentale des performances</li></ul></li>
+<li><b>III. Bloc fonctionnel 2 (l'inverseur)</b><ul><li>Schéma fonctionnel</li><li>Vérification théorique des performances</li></ul></li>
+</ol>
+    </div>
+  </div>
+</div></main>
+
+<style>
+.proc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;counter-reset:s}
+.step .ph{aspect-ratio:4/3}
+.step h3{font-size:26px;margin-top:14px}
+.step h3::before{counter-increment:s;content:counter(s) ". ";color:var(--acc)}
+.step p{font-size:15px;color:var(--mute);margin-top:6px}
+.loop{margin-top:26px;font-family:"Instrument Serif",serif;font-style:italic;font-size:24px}
+.loop b{color:var(--acc);font-weight:400}
+@media(max-width:900px){.proc{grid-template-columns:1fr 1fr}}
+</style>
+<main class="view" id="v-procedure"><div class="wrap pg">
+  <div class="ph1"><div><div class="kick">II — Vérifier · méthode d'exécution</div><h2>Procédure</h2></div></div>
+  <div class="proc">
+    <div class="step"><div class="ph"><img src="img/table.jpg" alt="Table de vérité et calculs à la main"></div><h3>Préparer</h3><p>Table de vérité et équations logiques posées à la main.</p></div>
+    <div class="step"><div class="ph"><img src="img/breadboard.jpg" alt="Montage sur plaque d'essai"></div><h3>Câbler</h3><p>Montage du circuit sur plaque d'essai.</p></div>
+    <div class="step"><div class="ph"><img src="img/vhdl.jpg" alt="Code VHDL sur poste"></div><h3>Programmer</h3><p>Description en VHDL et affectation des broches de la carte.</p></div>
+    <div class="step"><div class="ph w"><img src="img/keysight.jpg" alt="Oscilloscope numérique"></div><h3>Mesurer</h3><p>Contrôle des signaux à l'oscilloscope.</p></div>
+  </div>
+  <p class="loop">Si la mesure ne correspond pas, <b>on revient au montage</b> et on recommence.</p>
+</div></main>
+
+<style>
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.pair .ph{aspect-ratio:3/4}
+.pair .ph.w img{padding:10px}
+.eqs{display:grid;gap:8px;margin:22px 0 6px}
+.eqs div{border:1px solid var(--line);padding:12px 16px;font-family:"Instrument Serif",serif;font-style:italic;font-size:24px}
+.eqs span{color:var(--acc)}
+.scroll{overflow-x:auto}
+.tt{border-collapse:collapse;width:100%;min-width:520px;text-align:center}
+.tt th,.tt td{border-bottom:1px solid var(--line);padding:10px 8px}
+.tt th{font-weight:500;color:var(--mute);font-size:14px}
+.tt td.on{color:var(--acc);font-weight:600}
+</style>
+<main class="view" id="v-identification"><div class="wrap pg">
+  <div class="ph1"><div><div class="kick">II — Vérifier · méthode d'exécution</div><h2>Identification + description</h2></div></div>
+  <div class="two">
+    <div>
+      <h3>Le dé électronique</h3>
+      <p style="margin-top:14px">Le montage affiche les faces d'un dé avec 7 DEL (L1 à L7), pilotées par trois sorties Q3, Q2, Q1. Les DEL placées symétriquement s'allument ensemble, ce qui réduit le problème à quatre équations tirées de la table de vérité.</p>
+      <div class="eqs">
+        <div><span>L4</span> = Q1</div>
+        <div><span>L2 = L6</span> = Q3</div>
+        <div><span>L1 = L7</span> = Q2 + Q3</div>
+        <div><span>L3 = L5</span> = Q2 · Q3</div>
+      </div>
+      <p class="cap">Équations obtenues à partir de la table de vérité, puis vérifiées sur le montage.</p>
+    </div>
+    <div class="pair">
+      <div class="ph"><img src="img/breadboard.jpg" alt="Dé électronique câblé sur plaque d'essai avec 7 DEL vertes"></div>
+      <div class="ph w"><img src="img/dice.jpg" alt="Patron des six faces d'un dé"></div>
+    </div>
+  </div>
+  <div class="sub"><h3>Table de vérité</h3></div>
+  <div class="scroll"><table class="tt"><thead><tr><th>Q3</th><th>Q2</th><th>Q1</th><th>L1 = L7</th><th>L2 = L6</th><th>L3 = L5</th><th>L4</th><th>Face</th></tr></thead><tbody id="tt"></tbody></table></div>
+</div></main>
+
+<style>
+.concl{text-align:center;padding:clamp(40px,8vw,100px) 0}
+.concl h2{font-size:clamp(64px,13vw,180px);font-style:normal}
+.concl p{margin:24px auto 0;color:var(--mute)}
+.note{font-size:13px}
+</style>
+<main class="view" id="v-conclusion"><div class="wrap pg">
+  <div class="concl">
+    <div class="kick">II — Vérifier</div>
+    <h2>Conclusion</h2>
+    <p>Cette première année de BUT GEII m'a permis de passer de la conception d'un circuit à sa vérification par la mesure, en m'appuyant sur une méthode claire : préparer, câbler, programmer, mesurer.</p>
+    <p class="note">Texte de conclusion à personnaliser.</p>
+  </div>
+</div></main>
+
+
+<style>
+.todo{border:1px dashed var(--acc);padding:16px 20px;color:var(--mute);margin:14px 0 0;font-size:15px}
+.todo b{color:var(--acc);font-weight:500}
+.draft{font-size:13px;color:var(--acc);margin-bottom:18px}
+.blocks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.blk{border:1px solid var(--line);padding:clamp(20px,3vw,32px)}
+.blk h3{margin-bottom:12px}
+.blk p{color:#d6d6d6}
+.qa{display:grid;gap:14px}
+.qa>div{border-top:1px solid var(--line);padding-top:18px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:20px}
+.qa h3{font-size:clamp(22px,2.6vw,28px)}
+.road{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.road li{background:#000;padding:22px}
+.road time{display:block;color:var(--acc);font-size:13px}
+.road b{display:block;font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;font-size:26px;line-height:1.1;margin:6px 0}
+.road span{color:var(--mute);font-size:14px}
+.road li.next{background:#fff;color:#000}.road li.next span{color:#444}.road li.next time{color:#3340d6}
+@media(max-width:820px){.blocks,.qa>div{grid-template-columns:1fr}.road{grid-template-columns:1fr 1fr}}
+</style>
+<main class="view" id="v-analyse"><div class="wrap pg">
+  <div class="ph1"><div><div class="kick">III — Bilan et avenir</div><h2>Analyse réflexive</h2></div></div>
+  <p class="draft">Proposition de texte rédigée à partir des projets du portfolio : à relire et à mettre à ta façon.</p>
+  <div class="blocks">
+    <div class="blk"><h3>Ce que j'ai appris</h3><p>Cette année m'a appris à mener un circuit de bout en bout : partir d'un schéma fonctionnel, calculer les composants, câbler, puis vérifier à l'oscilloscope que le montage fait ce qui est attendu. Le métronome et le dé électronique m'ont montré qu'un montage se construit bloc par bloc.</p></div>
+    <div class="blk"><h3>Mes difficultés</h3><p>Passer de la théorie à la pratique demande beaucoup de rigueur : sur une plaque d'essai, une erreur de câblage se repère souvent seulement à la mesure. J'ai appris à revenir au montage et à recommencer avec méthode.</p><div class="todo"><b>À compléter :</b> une difficulté précise que tu as rencontrée et comment tu l'as surmontée.</div></div>
+    <div class="blk"><h3>Ce que je retiens de mes expériences</h3><p>Mes expériences d'agent d'accueil et de vendeur m'ont apporté le sens du service, l'organisation et le travail en équipe, que je retrouve dans les travaux pratiques et les projets de groupe.</p></div>
+    <div class="blk"><h3>Mes axes de progrès</h3><div class="todo"><b>À compléter :</b> ce que tu veux améliorer (par exemple la programmation, la rédaction des comptes rendus, l'autonomie en TP).</div></div>
+  </div>
+</div></main>
+
+<main class="view" id="v-parcours"><div class="wrap pg">
+  <div class="ph1"><div><div class="kick">III — Bilan et avenir</div><h2>Parcours et perspectives</h2></div></div>
+  <ol class="road">
+    <li><time>2022 – 2023</time><b>Baccalauréat technologique</b><span>LPO Gaspard Monge</span></li>
+    <li><time>2025</time><b>Habilitation B1V</b><span>Univ. Évry Paris-Saclay</span></li>
+    <li><time>2025 – en cours</time><b>BUT GEII</b><span>Apprenti, Univ. Évry Paris-Saclay</span></li>
+    <li class="next"><time>Et après</time><b>Réorientation</b><span>Nouvelle formation à préciser</span></li>
+  </ol>
+  <div class="blocks" style="margin-top:clamp(32px,5vw,56px)">
+    <div class="blk"><h3>Mon parcours</h3><p>Après un baccalauréat technologique au LPO Gaspard Monge, j'ai rejoint le BUT GEII de l'Université d'Évry Paris-Saclay en apprentissage, où j'ai découvert l'électronique, la mesure et la programmation.</p><div class="todo"><b>À compléter :</b> ce que tu as fait entre 2023 et 2025, et pourquoi tu as choisi le BUT GEII.</div></div>
+    <div class="blk"><h3>Ma réorientation</h3><div class="todo"><b>À compléter :</b> vers quelle formation ou quel domaine tu te réorientes.</div><div class="todo"><b>À compléter :</b> pourquoi ce choix (ce qui t'a fait changer de voie, ce qui t'attire).</div></div>
+    <div class="blk"><h3>Ce que j'emporte du GEII</h3><p>Quelle que soit la suite, je garde de cette année une méthode de travail (préparer, réaliser, vérifier), la lecture de schémas, l'usage des appareils de mesure et des bases en programmation.</p></div>
+    <div class="blk"><h3>Mes perspectives</h3><div class="todo"><b>À compléter :</b> ton objectif à court terme (formation visée, rentrée) et le métier ou le secteur qui t'intéresse.</div></div>
+  </div>
+</div></main>
+
+<main class="view" id="v-interview"><div class="wrap pg">
+  <div class="ph1"><div><div class="kick">III — Bilan et avenir</div><h2>Interview</h2></div></div>
+  <div class="todo" style="margin:0 0 clamp(28px,4vw,44px)"><b>À compléter :</b> qui as-tu interviewé (nom, poste, entreprise ou formation), et quand ?</div>
+  <div class="qa" id="qa"></div>
+</div></main>
+<style>
+#v-contact{background:#fff;color:#000;min-height:calc(100svh - 61px)}
+#v-contact .kick{color:#3340d6}
+.fc{display:flex;flex-direction:column;gap:8px;margin-top:28px;font-family:"Instrument Serif",serif;font-style:italic;font-size:clamp(28px,4.5vw,52px);line-height:1.2}
+#v-contact .pager{border-color:#ccc}
+#v-contact .pager small{color:#555}
+</style>
+<main class="view" id="v-contact"><div class="wrap pg">
+  <div class="kick">Contact</div>
+  <h2>Me contacter</h2>
+  <div class="fc"><a href="mailto:bakayomoruyi@gmail.com">bakayomoruyi@gmail.com</a><span>07 58 41 87 01</span></div>
+</div></main>
+
+<style>
+.foot{border-top:1px solid var(--line);padding:24px 0;color:var(--mute);font-size:14px}
+.foot .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+</style>
+<footer class="foot"><div class="wrap"><span>Bakay Omoruyi — Portfolio</span><span>BUT 1 GEII · 2025-2026</span></div></footer>
+
+<script>
+{
+const S=[
+ ["Électronique","breadboard","Câblage de circuits logiques sur plaque d'essai."],
+ ["VHDL / FPGA","vhdl","Description matérielle sous ISE pour la carte Basys 2."],
+ ["Mesure","osc","Relevés de signaux à l'oscilloscope."],
+ ["Arduino","ardcode","Programmation C de la carte (registres PORTB)."],
+ ["Simulation","simu","Simulation de circuits à amplificateur opérationnel sous PSIM."]
+];
+const Q=["Pouvez-vous vous présenter et décrire votre parcours ?","En quoi consiste votre métier au quotidien ?","Quelles compétences sont indispensables dans votre domaine ?","Qu'est-ce qui vous plaît le plus, et le moins, dans votre travail ?","Quels conseils donneriez-vous à un étudiant qui se réoriente ?"];
+document.getElementById('qa').innerHTML=Q.map(q=>`<div><h3>${q}</h3><div class="todo" style="margin:0"><b>Réponse à compléter</b></div></div>`).join('');
+const T=[[0,0,1,0,0,0,1],[0,1,0,1,0,0,0],[0,1,1,1,0,0,1],[1,0,0,1,1,0,0],[1,0,1,1,1,0,1],[1,1,0,1,1,1,0]];
+document.getElementById('tt').innerHTML=T.map((r,i)=>'<tr>'+r.map((v,j)=>`<td${j>2&&v?' class="on"':''}>${v}</td>`).join('')+`<td>${i+1}</td></tr>`).join('');
+document.getElementById('skills').innerHTML=S.map(([t,i,d])=>`<div class="skill"><div class="ph"><img src="img/${i}.jpg" alt="${t}"></div><h3>${t}</h3><p>${d}</p></div>`).join('');
+
+const order=[["profil","Qui suis-je ?"],["competences","Mes compétences"],["projets","Mes projets"],["metronome","Métronome"],["dossier","Dossier de fabrication"],["procedure","Procédure"],["identification","Identification"],["conclusion","Conclusion"],["analyse","Analyse réflexive"],["parcours","Parcours et perspectives"],["interview","Interview"],["contact","Contact"]];
+const names=Object.fromEntries(order);
+order.forEach(([id],i)=>{
+  const box=document.querySelector('#v-'+id+' .pg'); if(!box) return;
+  const p=order[i-1],n=order[i+1];
+  box.insertAdjacentHTML('beforeend',`<nav class="pager">${p?`<a href="#${p[0]}"><small>Précédent</small><b>← ${p[1]}</b></a>`:`<a href="#accueil"><small>Retour</small><b>← Accueil</b></a>`}${n?`<a class="nx" href="#${n[0]}"><small>Suivant</small><b>${n[1]} →</b></a>`:`<a class="nx" href="#accueil"><small>Retour</small><b>Accueil →</b></a>`}</nav>`);
+});
+const crumb=document.getElementById('crumb');
+function show(){
+  let h=location.hash.slice(1);
+  if(!document.getElementById('v-'+h)) h='accueil';
+  document.querySelectorAll('.view').forEach(v=>v.classList.toggle('on',v.id==='v-'+h));
+  crumb.textContent=h==='accueil'?'Portfolio · BUT 1 GEII':'← Accueil · '+names[h];
+  window.scrollTo(0,0);
+}
+crumb.addEventListener('click',()=>{if(location.hash&&location.hash!=='#accueil')location.hash='accueil'});
+crumb.style.cursor='pointer';
+addEventListener('hashchange',show);show();
+}
+</script>
+</body>
+</html>
